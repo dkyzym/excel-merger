@@ -1,0 +1,15 @@
+# Зависимости Node.js
+node_modules/
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# Логи
+npm-debug.log*
+
+# Сгенерированные файлы (чтобы не засорять репозиторий отчетами)
+Final_Report_*.xlsx
+Errors_ABC_Only_*.xlsx
+Final_Data_*.json
+*.xlsx
